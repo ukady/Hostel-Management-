@@ -1,0 +1,124 @@
+/* Hostel Management styles: navy #0b2545, bright blue #1e90ff, white */
+:root{
+    --navy:#0b2545;
+    --blue:#004D32;
+    --bg:#f3f6fb}
+body{
+    background:var(--bg);
+    color:#1c2b3a;
+}
+.btn-primary{
+    --bs-btn-bg:var(--blue);
+    --bs-btn-border-color:var(--blue);
+    --bs-btn-hover-bg:#003a24;
+    --bs-btn-hover-border-color:#003a24;
+}
+.card{
+    border:0;
+    box-shadow:0 1px 4px rgba(0,0,0,.06);
+}
+
+/* Homepage + auth pages */
+.hero,.auth-wrap{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:1rem;
+    background:linear-gradient(160deg,var(--navy),#011530);
+}
+.hero{
+    text-align:center;
+    color:#fff;
+}
+.hero .btn{
+    min-width:230px;
+}
+.auth-card{
+    width:100%;
+    max-width:420px;
+    border-radius:1rem;
+}
+
+/* Dashboard shell */
+.topbar{
+    position:fixed;
+    top:0;
+    left:0;
+    right:0;
+    height:56px;
+    background:var(--navy);
+    color:#fff;
+    display:flex;
+    align-items:center;
+    gap:.6rem;
+    padding:0 1rem;
+    z-index:1030;
+}
+.sidebar{
+    position:fixed;
+    top:56px;
+    bottom:0;
+    left:0;
+    width:240px;
+    background:var(--navy);
+    padding:1rem .75rem;
+    z-index:1020;
+    overflow-y:auto;
+}
+.sidebar .nav-link{
+    color:#c9d6ea;
+    border-radius:.5rem;
+    margin-bottom:.2rem;
+}
+.sidebar .nav-link:hover{
+    background:rgba(255,255,255,.08);
+    color:#fff;
+}
+.sidebar .nav-link.active{
+    background:var(--blue);
+    color:#fff;
+}
+.sidebar .nav-link i{
+    margin-right:.5rem;
+}
+.content{
+    padding:76px 1rem 2rem;
+}
+@media(min-width:992px){
+    .content{
+        margin-left:240px;
+        padding-left:1.5rem;
+        padding-right:1.5rem;
+        }}
+@media(max-width:991px){
+    .sidebar{
+        transform:translateX(-100%);
+        transition:transform .2s;
+    }
+    .sidebar.open{transform:none}}
+.stat{
+    border-left:4px solid var(--blue)
+}
+.stat i{
+    font-size:1.6rem;
+}
+.stat .num{
+    font-size:1.8rem;
+    font-weight:700;
+    color:var(--navy);
+}
+.avatar{
+    width:110px;
+    height:110px;
+    border-radius:50%;
+    object-fit:cover;
+    background:#dde6f3;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:3rem;color:#7d8fa9;
+}
+.desc{
+    max-width:260px;
+}
